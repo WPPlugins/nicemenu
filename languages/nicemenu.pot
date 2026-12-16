@@ -1,0 +1,1162 @@
+# Copyright (C) 2026 webjungle
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: NiceMenu – Restaurant Table Reservations 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nicemenu\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-25T11:09:32+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: nicemenu\n"
+
+#. Plugin Name of the plugin
+#: nicemenu.php
+msgid "NiceMenu – Restaurant Table Reservations"
+msgstr ""
+
+#. Description of the plugin
+#: nicemenu.php
+msgid "Connect your restaurant website to NiceMenu. Embed reservations with a form, mini widget or reservation button."
+msgstr ""
+
+#. Author of the plugin
+#: nicemenu.php
+msgid "webjungle"
+msgstr ""
+
+#. Author URI of the plugin
+#: nicemenu.php
+msgid "https://webjungle.ch/"
+msgstr ""
+
+#: includes/admin-footer.php:12
+msgid "Created by"
+msgstr ""
+
+#: includes/admin-footer.php:12
+msgid "Websites, apps and digital solutions."
+msgstr ""
+
+#: includes/admin-header.php:20
+msgid "Website integration"
+msgstr ""
+
+#: includes/admin-header.php:27
+msgid "NiceMenu account"
+msgstr ""
+
+#: includes/admin-header.php:31
+msgid "Back to settings"
+msgstr ""
+
+#: includes/admin-header.php:32
+msgid "Open NiceMenu"
+msgstr ""
+
+#: includes/admin-header.php:37
+msgid "Your NiceMenu location is connected. You can now configure your widgets."
+msgstr ""
+
+#: includes/admin-header.php:38
+msgid "The connection was removed and the website widgets were disabled. Your designs have been kept."
+msgstr ""
+
+#: includes/admin-header.php:39
+msgid "The connection was cancelled. Your previous settings have been kept."
+msgstr ""
+
+#: includes/admin-header.php:40
+msgid "The connection request has expired. Please sign in to NiceMenu again."
+msgstr ""
+
+#: includes/admin-header.php:41
+msgid "The connection could not be completed. Please try again. Your previous connection has been kept."
+msgstr ""
+
+#: includes/admin-navigation.php:14
+msgid "NiceMenu navigation"
+msgstr ""
+
+#: includes/admin-navigation.php:17
+#: includes/class-settings.php:292
+msgid "Overview"
+msgstr ""
+
+#: includes/admin-navigation.php:18
+#: includes/class-settings.php:293
+#: includes/overview-page.php:25
+#: includes/settings-page.php:29
+msgid "Reservations"
+msgstr ""
+
+#: includes/admin-navigation.php:19
+#: includes/class-settings.php:294
+#: includes/overview-page.php:35
+msgid "Connection"
+msgstr ""
+
+#: includes/admin-navigation.php:20
+#: includes/class-settings.php:295
+#: includes/overview-page.php:32
+#: includes/support-page.php:34
+msgid "Help & support"
+msgstr ""
+
+#: includes/class-connection.php:133
+msgid "Please start the connection from the NiceMenu settings."
+msgstr ""
+
+#: includes/class-elementor-reservation.php:47
+#: blocks/reservation/index.js:51
+msgid "NiceMenu reservations"
+msgstr ""
+
+#: includes/class-elementor-reservation.php:70
+#: includes/settings-page.php:38
+#: blocks/reservation/index.js:30
+msgid "Reservation settings"
+msgstr ""
+
+#: includes/class-elementor-reservation.php:74
+#: includes/settings-page.php:53
+#: blocks/reservation/index.js:31
+msgid "Display"
+msgstr ""
+
+#: includes/class-elementor-reservation.php:78
+#: includes/settings-page.php:57
+#: blocks/reservation/index.js:9
+msgid "Inline form"
+msgstr ""
+
+#: includes/class-elementor-reservation.php:79
+#: includes/settings-page.php:56
+#: includes/settings-page.php:101
+#: blocks/reservation/index.js:10
+msgid "Reservation button"
+msgstr ""
+
+#: includes/class-elementor-reservation.php:80
+#: includes/settings-page.php:41
+#: includes/settings-page.php:55
+#: includes/settings-page.php:101
+#: blocks/reservation/index.js:11
+msgid "Mini widget"
+msgstr ""
+
+#: includes/class-elementor-reservation.php:87
+#: blocks/reservation/index.js:32
+msgid "Button label (optional)"
+msgstr ""
+
+#: includes/class-elementor-reservation.php:90
+#: blocks/reservation/index.js:32
+msgid "Leave empty to use the configured label."
+msgstr ""
+
+#: includes/class-elementor-reservation.php:96
+#: includes/settings-page.php:71
+#: blocks/reservation/index.js:33
+msgid "Language"
+msgstr ""
+
+#: includes/class-elementor-reservation.php:100
+#: includes/class-elementor-reservation.php:116
+#: blocks/reservation/index.js:14
+#: blocks/reservation/index.js:35
+msgid "Use plugin settings"
+msgstr ""
+
+#: includes/class-elementor-reservation.php:101
+#: includes/settings-page.php:73
+#: blocks/reservation/index.js:15
+msgid "Website language"
+msgstr ""
+
+#: includes/class-elementor-reservation.php:102
+#: includes/settings-page.php:74
+#: blocks/reservation/index.js:16
+msgid "German"
+msgstr ""
+
+#: includes/class-elementor-reservation.php:103
+#: includes/settings-page.php:75
+#: blocks/reservation/index.js:16
+msgid "French"
+msgstr ""
+
+#: includes/class-elementor-reservation.php:104
+#: includes/settings-page.php:76
+#: blocks/reservation/index.js:17
+msgid "Italian"
+msgstr ""
+
+#: includes/class-elementor-reservation.php:105
+#: includes/settings-page.php:77
+#: blocks/reservation/index.js:17
+msgid "English"
+msgstr ""
+
+#: includes/class-elementor-reservation.php:112
+#: includes/settings-page.php:86
+#: blocks/reservation/index.js:34
+msgid "Loading"
+msgstr ""
+
+#: includes/class-elementor-reservation.php:117
+#: includes/settings-page.php:88
+#: blocks/reservation/index.js:36
+msgid "Automatically"
+msgstr ""
+
+#: includes/class-elementor-reservation.php:118
+#: includes/settings-page.php:89
+#: blocks/reservation/index.js:37
+msgid "Only after a click"
+msgstr ""
+
+#: includes/class-elementor-reservation.php:125
+#: includes/settings-page.php:66
+#: blocks/reservation/index.js:39
+msgid "Widget profile"
+msgstr ""
+
+#: includes/class-elementor-reservation.php:128
+#: blocks/reservation/index.js:39
+msgid "Leave empty to use the configured profile."
+msgstr ""
+
+#: includes/class-guest-language.php:136
+#: includes/mini-widget-panel.php:102
+#: includes/settings-page.php:62
+#: blocks/reservation/index.js:27
+msgid "Book a table"
+msgstr ""
+
+#: includes/class-guest-language.php:137
+msgid "Load reservations"
+msgstr ""
+
+#: includes/class-guest-language.php:138
+msgid "Loading connects your browser to NiceMenu."
+msgstr ""
+
+#: includes/class-guest-language.php:139
+msgid "Loading reservations…"
+msgstr ""
+
+#: includes/class-guest-language.php:140
+msgid "The widget could not be loaded. Please use the reservation link."
+msgstr ""
+
+#: includes/class-plugin.php:37
+msgid "Settings"
+msgstr ""
+
+#: includes/class-reservations.php:186
+msgid "NiceMenu reservation widget. The live widget is shown on your website."
+msgstr ""
+
+#: includes/class-settings.php:195
+msgid "Select up to 500 valid WordPress pages. The previous settings have been kept."
+msgstr ""
+
+#: includes/class-settings.php:202
+msgid "Please use the provided fields and a valid NiceMenu embed link."
+msgstr ""
+
+#: includes/class-settings.php:215
+msgid "Use the available design options and the indicated spacing limits."
+msgstr ""
+
+#: includes/class-settings.php:220
+msgid "Use valid colors, fonts and the indicated design limits. The previous settings have been kept."
+msgstr ""
+
+#: includes/class-settings.php:246
+msgid "Please select one of the available options."
+msgstr ""
+
+#: includes/class-settings.php:251
+msgid "The widget profile may contain letters, numbers, underscores and hyphens only."
+msgstr ""
+
+#: includes/class-settings.php:264
+msgid "Enter an HTTPS NiceMenu reservation link and its public widget token. The previous settings have been kept."
+msgstr ""
+
+#: includes/class-settings.php:290
+#: includes/class-settings.php:299
+msgid "NiceMenu"
+msgstr ""
+
+#: includes/class-settings.php:364
+msgid "This website uses NiceMenu for restaurant reservations. When a widget loads, the browser connects to nicemenu.ch, transmitting technical connection data such as the IP address. Reservation details entered by the visitor are sent directly to NiceMenu. This WordPress plugin does not store reservation records or add analytics. The service widget uses session storage to maintain a reservation flow and may load OpenStreetMap tiles and Nominatim address lookup when its location features are used. External directions links open Google Maps only when followed. Review the actual restaurant configuration, optional media, storage, recipients and applicable consent requirements before publishing your privacy policy."
+msgstr ""
+
+#: includes/class-settings.php:365
+msgid "If available, the hosted NiceMenu widget offers optional reservation diagnostics in its privacy information. Only with separate consent, it measures form steps, booking selections and technical timing using a pseudonymous session. Contact details and free-text field contents are not collected for this measurement. Booking is available without diagnostics. Consent can be withdrawn in the widget. The WordPress plugin does not enable or manage this measurement itself."
+msgstr ""
+
+#: includes/class-settings.php:366
+#: includes/connection-page.php:36
+#: includes/settings-page.php:243
+#: includes/support-page.php:40
+msgid "NiceMenu privacy policy"
+msgstr ""
+
+#: includes/class-settings.php:366
+#: includes/connection-page.php:36
+#: includes/settings-page.php:243
+#: includes/support-page.php:40
+msgid "NiceMenu guest terms (German)"
+msgstr ""
+
+#: includes/connection-page.php:21
+#: includes/overview-page.php:19
+msgid "Your NiceMenu access"
+msgstr ""
+
+#: includes/connection-page.php:21
+msgid "NiceMenu connection"
+msgstr ""
+
+#: includes/connection-page.php:22
+msgid "Connect your restaurant"
+msgstr ""
+
+#: includes/connection-page.php:22
+msgid "Manage your restaurant connection"
+msgstr ""
+
+#: includes/connection-page.php:23
+msgid "Sign in to NiceMenu and choose your location. Your widget settings are imported automatically."
+msgstr ""
+
+#: includes/connection-page.php:25
+msgid "Connected location:"
+msgstr ""
+
+#: includes/connection-page.php:33
+msgid "Enable reservation widgets after connecting."
+msgstr ""
+
+#: includes/connection-page.php:36
+msgid "Reservation details are sent directly to NiceMenu."
+msgstr ""
+
+#: includes/connection-page.php:37
+#: includes/settings-page.php:242
+#: includes/support-page.php:40
+msgid "Restaurant service agreements are arranged separately with NiceMenu."
+msgstr ""
+
+#: includes/connection-page.php:37
+#: includes/settings-page.php:243
+#: includes/support-page.php:40
+msgid "Service plans"
+msgstr ""
+
+#: includes/connection-page.php:41
+msgid "Connect with NiceMenu"
+msgstr ""
+
+#: includes/connection-page.php:41
+msgid "Connect another location"
+msgstr ""
+
+#: includes/connection-page.php:44
+msgid "Your password stays with NiceMenu."
+msgstr ""
+
+#: includes/connection-page.php:47
+msgid "New to NiceMenu?"
+msgstr ""
+
+#: includes/connection-page.php:47
+msgid "Create a NiceMenu account"
+msgstr ""
+
+#: includes/connection-page.php:51
+msgid "Disconnecting disables the website widgets. Your saved designs are kept."
+msgstr ""
+
+#: includes/connection-page.php:52
+msgid "Disconnect NiceMenu"
+msgstr ""
+
+#: includes/connection-page.php:61
+msgid "Made for hospitality."
+msgstr ""
+
+#: includes/connection-page.php:62
+msgid "Your restaurant. Your tools."
+msgstr ""
+
+#: includes/connection-page.php:63
+msgid "One system for your everyday restaurant operations."
+msgstr ""
+
+#: includes/mini-widget-panel.php:14
+msgid "Bottom right"
+msgstr ""
+
+#: includes/mini-widget-panel.php:15
+msgid "Bottom left"
+msgstr ""
+
+#: includes/mini-widget-panel.php:16
+msgid "Top right"
+msgstr ""
+
+#: includes/mini-widget-panel.php:17
+msgid "Top left"
+msgstr ""
+
+#: includes/mini-widget-panel.php:31
+msgid "Mini widget on your website"
+msgstr ""
+
+#: includes/mini-widget-panel.php:32
+msgid "Adds one floating button through the theme footer. No shortcode is required. An existing mini shortcode prevents a second automatic button."
+msgstr ""
+
+#: includes/mini-widget-panel.php:33
+msgid "Enable automatic mini widget"
+msgstr ""
+
+#: includes/mini-widget-panel.php:33
+msgid "Display the floating reservation button on the selected pages and devices."
+msgstr ""
+
+#: includes/mini-widget-panel.php:35
+msgid "Display rules"
+msgstr ""
+
+#: includes/mini-widget-panel.php:41
+msgid "Show on"
+msgstr ""
+
+#: includes/mini-widget-panel.php:43
+msgid "All pages"
+msgstr ""
+
+#: includes/mini-widget-panel.php:44
+msgid "Only selected pages"
+msgstr ""
+
+#: includes/mini-widget-panel.php:45
+msgid "All except selected pages"
+msgstr ""
+
+#: includes/mini-widget-panel.php:54
+msgid "Devices"
+msgstr ""
+
+#: includes/mini-widget-panel.php:56
+msgid "Desktop and mobile"
+msgstr ""
+
+#: includes/mini-widget-panel.php:57
+msgid "Desktop only"
+msgstr ""
+
+#: includes/mini-widget-panel.php:58
+msgid "Mobile only"
+msgstr ""
+
+#: includes/mini-widget-panel.php:65
+msgid "Select published pages"
+msgstr ""
+
+#: includes/mini-widget-panel.php:66
+msgid "Search pages"
+msgstr ""
+
+#: includes/mini-widget-panel.php:74
+msgid "(Untitled page)"
+msgstr ""
+
+#. translators: %d: WordPress page ID.
+#: includes/mini-widget-panel.php:77
+#, php-format
+msgid "Page #%d (not published)"
+msgstr ""
+
+#: includes/mini-widget-panel.php:79
+msgid "No matching pages."
+msgstr ""
+
+#: includes/mini-widget-panel.php:82
+msgid "These rules affect only the automatic footer widget. Explicit shortcodes, blocks and Elementor widgets remain independent."
+msgstr ""
+
+#: includes/mini-widget-panel.php:83
+msgid "With no pages selected, the automatic widget will not appear."
+msgstr ""
+
+#: includes/mini-widget-panel.php:85
+msgid "Position and appearance"
+msgstr ""
+
+#: includes/mini-widget-panel.php:87
+msgid "Desktop position"
+msgstr ""
+
+#: includes/mini-widget-panel.php:92
+msgid "Appearance"
+msgstr ""
+
+#: includes/mini-widget-panel.php:94
+msgid "Icon and label"
+msgstr ""
+
+#: includes/mini-widget-panel.php:95
+msgid "Icon only"
+msgstr ""
+
+#: includes/mini-widget-panel.php:100
+#: includes/mini-widget-panel.php:107
+msgid "Horizontal spacing (0–64 px)"
+msgstr ""
+
+#: includes/mini-widget-panel.php:101
+#: includes/mini-widget-panel.php:108
+msgid "Vertical spacing (0–120 px)"
+msgstr ""
+
+#: includes/mini-widget-panel.php:102
+msgid "Mini widget label"
+msgstr ""
+
+#: includes/mini-widget-panel.php:104
+msgid "Separate mobile position"
+msgstr ""
+
+#: includes/mini-widget-panel.php:104
+msgid "Use different corner and spacing on screens up to 767 px wide."
+msgstr ""
+
+#: includes/mini-widget-panel.php:106
+msgid "Mobile position"
+msgstr ""
+
+#: includes/mini-widget-panel.php:110
+msgid "Position settings also apply to manually inserted mini widgets. Device and page rules apply only to the automatic one."
+msgstr ""
+
+#: includes/mini-widget-panel.php:111
+msgid "Design the mini widget"
+msgstr ""
+
+#: includes/overview-page.php:19
+msgid "Your restaurant, connected."
+msgstr ""
+
+#: includes/overview-page.php:19
+msgid "Set up the tools your website needs. Your reservation rules and guest management stay in NiceMenu."
+msgstr ""
+
+#: includes/overview-page.php:20
+#: includes/settings-page.php:29
+msgid "Open your website"
+msgstr ""
+
+#: includes/overview-page.php:26
+msgid "Embed an inline form, a reservation button or a floating mini widget on your website."
+msgstr ""
+
+#: includes/overview-page.php:28
+msgid "Restaurant connected"
+msgstr ""
+
+#: includes/overview-page.php:29
+msgid "Service enabled"
+msgstr ""
+
+#: includes/overview-page.php:29
+msgid "Enable reservations"
+msgstr ""
+
+#: includes/overview-page.php:29
+msgid "Control whether your website can load the NiceMenu service."
+msgstr ""
+
+#: includes/overview-page.php:30
+msgid "Automatic mini widget configured"
+msgstr ""
+
+#: includes/overview-page.php:30
+msgid "Choose an embedding method"
+msgstr ""
+
+#: includes/overview-page.php:30
+msgid "Use a block, shortcode or the automatic mini widget, then check your website."
+msgstr ""
+
+#: includes/overview-page.php:32
+msgid "Configure reservations"
+msgstr ""
+
+#: includes/overview-page.php:36
+msgid "Location approved"
+msgstr ""
+
+#: includes/overview-page.php:37
+msgid "Your website location is saved. Check its public configuration whenever you need to verify the connection."
+msgstr ""
+
+#: includes/overview-page.php:39
+msgid "Manage connection"
+msgstr ""
+
+#: includes/settings-page.php:29
+msgid "Choose how guests book, adjust the design and control the floating mini widget."
+msgstr ""
+
+#: includes/settings-page.php:34
+msgid "NiceMenu connected"
+msgstr ""
+
+#: includes/settings-page.php:36
+msgid "Enable the NiceMenu service"
+msgstr ""
+
+#: includes/settings-page.php:39
+msgid "Embedding"
+msgstr ""
+
+#: includes/settings-page.php:40
+msgid "Design buttons"
+msgstr ""
+
+#: includes/settings-page.php:42
+msgid "Instructions"
+msgstr ""
+
+#: includes/settings-page.php:47
+msgid "Choose your widget"
+msgstr ""
+
+#: includes/settings-page.php:62
+msgid "Shortcode button label"
+msgstr ""
+
+#: includes/settings-page.php:62
+msgid "Optional. An empty label follows the widget language."
+msgstr ""
+
+#: includes/settings-page.php:64
+#: includes/settings-page.php:236
+msgid "WordPress block editor"
+msgstr ""
+
+#: includes/settings-page.php:64
+msgid "Search for “NiceMenu reservations” in your editor and choose the display. Or use the shortcode below."
+msgstr ""
+
+#: includes/settings-page.php:64
+msgid "Configure automatic mini widget"
+msgstr ""
+
+#: includes/settings-page.php:65
+msgid "Profile, language and loading"
+msgstr ""
+
+#: includes/settings-page.php:93
+msgid "Click-to-load starts the NiceMenu connection only after visitor interaction."
+msgstr ""
+
+#: includes/settings-page.php:95
+msgid "Your shortcode"
+msgstr ""
+
+#: includes/settings-page.php:95
+msgid "Copy shortcode"
+msgstr ""
+
+#: includes/settings-page.php:95
+msgid "Shortcode copied."
+msgstr ""
+
+#: includes/settings-page.php:95
+msgid "Copy the selected shortcode manually."
+msgstr ""
+
+#: includes/settings-page.php:96
+msgid "No shortcode needed. The automatic mini widget follows your saved page and device rules."
+msgstr ""
+
+#: includes/settings-page.php:99
+msgid "Make it yours"
+msgstr ""
+
+#: includes/settings-page.php:100
+msgid "The reservation button and mini widget have independent designs. Choose central NiceMenu settings, your website theme, or a local template with the full button editor."
+msgstr ""
+
+#: includes/settings-page.php:101
+msgid "Design for"
+msgstr ""
+
+#: includes/settings-page.php:108
+msgid "Design source / template"
+msgstr ""
+
+#: includes/settings-page.php:110
+msgid "Use current NiceMenu settings"
+msgstr ""
+
+#: includes/settings-page.php:111
+msgid "Website theme"
+msgstr ""
+
+#: includes/settings-page.php:112
+msgid "NiceMenu template — edit here"
+msgstr ""
+
+#: includes/settings-page.php:113
+msgid "Outline"
+msgstr ""
+
+#: includes/settings-page.php:114
+msgid "Rounded"
+msgstr ""
+
+#: includes/settings-page.php:118
+msgid "NiceMenu settings follow the centrally saved design, label and profile on each page load. Website theme keeps your existing theme styles. Local templates are edited below."
+msgstr ""
+
+#: includes/settings-page.php:120
+msgid "The live button uses the latest NiceMenu settings. Use the connection check to retrieve the current public design for this preview. Edit the central design in NiceMenu."
+msgstr ""
+
+#: includes/settings-page.php:122
+msgid "Colors and hover"
+msgstr ""
+
+#: includes/settings-page.php:125
+msgid "Background"
+msgstr ""
+
+#: includes/settings-page.php:126
+msgid "Text color"
+msgstr ""
+
+#: includes/settings-page.php:127
+msgid "Border color"
+msgstr ""
+
+#: includes/settings-page.php:128
+msgid "Hover background"
+msgstr ""
+
+#: includes/settings-page.php:129
+msgid "Hover text color"
+msgstr ""
+
+#: includes/settings-page.php:130
+msgid "Hover border color"
+msgstr ""
+
+#: includes/settings-page.php:135
+msgid "Transparent"
+msgstr ""
+
+#: includes/settings-page.php:139
+msgid "Typography"
+msgstr ""
+
+#: includes/settings-page.php:140
+msgid "Font family"
+msgstr ""
+
+#: includes/settings-page.php:140
+msgid "Website font"
+msgstr ""
+
+#: includes/settings-page.php:140
+msgid "Inter is bundled locally. Use inherit for your website font. Other fonts must already be loaded by your theme."
+msgstr ""
+
+#: includes/settings-page.php:145
+msgid "Font weight"
+msgstr ""
+
+#: includes/settings-page.php:164
+msgid "Letter case"
+msgstr ""
+
+#: includes/settings-page.php:166
+msgid "As entered"
+msgstr ""
+
+#: includes/settings-page.php:167
+msgid "Uppercase"
+msgstr ""
+
+#: includes/settings-page.php:173
+msgid "Shape, spacing and transition"
+msgstr ""
+
+#: includes/settings-page.php:176
+msgid "Font size (12–64 px)"
+msgstr ""
+
+#: includes/settings-page.php:177
+msgid "Letter spacing (−2–10 px)"
+msgstr ""
+
+#: includes/settings-page.php:178
+msgid "Corner radius (0–100 px)"
+msgstr ""
+
+#: includes/settings-page.php:179
+msgid "Border width (0–12 px)"
+msgstr ""
+
+#: includes/settings-page.php:180
+msgid "Vertical padding (0–80 px)"
+msgstr ""
+
+#: includes/settings-page.php:181
+msgid "Horizontal padding (0–120 px)"
+msgstr ""
+
+#: includes/settings-page.php:182
+msgid "Hover transition (0–2000 ms)"
+msgstr ""
+
+#: includes/settings-page.php:191
+msgid "Size preset"
+msgstr ""
+
+#: includes/settings-page.php:193
+msgid "Compact"
+msgstr ""
+
+#: includes/settings-page.php:194
+#: includes/settings-page.php:249
+msgid "Normal"
+msgstr ""
+
+#: includes/settings-page.php:195
+msgid "Large"
+msgstr ""
+
+#: includes/settings-page.php:200
+msgid "0 ms disables color transitions. Reduced-motion preferences are respected. Numeric fields can be cleared while editing; completed values are checked on save."
+msgstr ""
+
+#: includes/settings-page.php:206
+msgid "Icon"
+msgstr ""
+
+#: includes/settings-page.php:208
+msgid "None"
+msgstr ""
+
+#: includes/settings-page.php:209
+msgid "Calendar"
+msgstr ""
+
+#: includes/settings-page.php:210
+msgid "Arrow"
+msgstr ""
+
+#: includes/settings-page.php:219
+msgid "Alignment"
+msgstr ""
+
+#: includes/settings-page.php:221
+msgid "Left"
+msgstr ""
+
+#: includes/settings-page.php:222
+msgid "Center"
+msgstr ""
+
+#: includes/settings-page.php:223
+msgid "Full width"
+msgstr ""
+
+#: includes/settings-page.php:233
+msgid "Ready in a few steps"
+msgstr ""
+
+#: includes/settings-page.php:234
+msgid "Automatic mini widget"
+msgstr ""
+
+#: includes/settings-page.php:234
+msgid "Connect NiceMenu and enable the service."
+msgstr ""
+
+#: includes/settings-page.php:234
+msgid "Open Mini widget, choose pages and devices, and enable automatic display."
+msgstr ""
+
+#: includes/settings-page.php:234
+msgid "Choose position and design, save, then clear your website cache."
+msgstr ""
+
+#: includes/settings-page.php:236
+msgid "Insert the NiceMenu reservations block, choose its display and save your page. The standard Shortcode block also works."
+msgstr ""
+
+#: includes/settings-page.php:237
+msgid "Find the NiceMenu reservations widget in Elementor, select its display and update your page. The Shortcode widget also works."
+msgstr ""
+
+#: includes/settings-page.php:238
+msgid "Classic editor"
+msgstr ""
+
+#: includes/settings-page.php:238
+msgid "Paste the shortcode into its own paragraph and save the page."
+msgstr ""
+
+#: includes/settings-page.php:239
+msgid "Which settings belong in NiceMenu?"
+msgstr ""
+
+#: includes/settings-page.php:239
+msgid "Availability, opening hours, areas, tables, capacities and the reservation dialog stay in NiceMenu. WordPress controls the placement and appearance of the website buttons."
+msgstr ""
+
+#: includes/settings-page.php:240
+#: includes/support-page.php:37
+msgid "Why is the mini widget missing?"
+msgstr ""
+
+#: includes/settings-page.php:240
+msgid "Check the connection, service switch and automatic display, then clear the page cache. Your theme must call wp_footer(). A profile disabled in NiceMenu also hides its widget."
+msgstr ""
+
+#: includes/settings-page.php:241
+#: includes/support-page.php:40
+msgid "Service terms and privacy"
+msgstr ""
+
+#: includes/settings-page.php:247
+msgid "Local design preview"
+msgstr ""
+
+#: includes/settings-page.php:248
+msgid "Preview"
+msgstr ""
+
+#: includes/settings-page.php:248
+msgid "Local preview of your website embedding. No live reservation form is loaded."
+msgstr ""
+
+#: includes/settings-page.php:249
+msgid "View"
+msgstr ""
+
+#: includes/settings-page.php:249
+msgid "Desktop"
+msgstr ""
+
+#: includes/settings-page.php:249
+msgid "Mobile"
+msgstr ""
+
+#: includes/settings-page.php:249
+msgid "State"
+msgstr ""
+
+#: includes/settings-page.php:249
+msgid "Hover"
+msgstr ""
+
+#: includes/settings-page.php:249
+msgid "Keyboard focus"
+msgstr ""
+
+#: includes/settings-page.php:250
+msgid "Reservation form"
+msgstr ""
+
+#: includes/settings-page.php:250
+#: includes/settings-page.php:251
+msgid "The live form follows your NiceMenu profile."
+msgstr ""
+
+#: includes/settings-page.php:251
+msgid "Preview uses the last retrieved public NiceMenu design."
+msgstr ""
+
+#: includes/settings-page.php:251
+msgid "Example design. Check the connection to retrieve your saved NiceMenu design."
+msgstr ""
+
+#: includes/settings-page.php:251
+msgid "Theme styling is shown as an example. Check your actual website for exact fonts and colors."
+msgstr ""
+
+#: includes/settings-page.php:251
+msgid "Preview of your current local design settings."
+msgstr ""
+
+#: includes/settings-page.php:251
+msgid "The automatic mini widget is hidden on this device."
+msgstr ""
+
+#: includes/settings-page.php:251
+msgid "Changes become public only after saving. Clear any page cache afterwards."
+msgstr ""
+
+#: includes/settings-page.php:255
+msgid "Save settings"
+msgstr ""
+
+#: includes/settings-page.php:255
+msgid "Discard changes"
+msgstr ""
+
+#: includes/settings-page.php:255
+msgid "Unsaved changes"
+msgstr ""
+
+#: includes/status-panel.php:14
+msgid "No recent check. Your saved location is connected locally."
+msgstr ""
+
+#: includes/status-panel.php:15
+msgid "Checking the public NiceMenu configuration…"
+msgstr ""
+
+#: includes/status-panel.php:16
+msgid "The public widget configuration is reachable."
+msgstr ""
+
+#: includes/status-panel.php:17
+msgid "NiceMenu did not accept this widget identity. Check the location and reconnect if needed."
+msgstr ""
+
+#: includes/status-panel.php:18
+msgid "NiceMenu could not be reached. Your saved settings have not changed."
+msgstr ""
+
+#: includes/status-panel.php:19
+msgid "The service returned an unexpected configuration. Retry or contact support."
+msgstr ""
+
+#: includes/status-panel.php:20
+msgid "The location connection changed. Reload this page before checking again."
+msgstr ""
+
+#: includes/status-panel.php:21
+msgid "The check could not be completed. Reload this page and try again."
+msgstr ""
+
+#: includes/status-panel.php:26
+msgid "Connection check"
+msgstr ""
+
+#: includes/status-panel.php:28
+msgid "Last checked:"
+msgstr ""
+
+#: includes/status-panel.php:29
+msgid "Check connection & design"
+msgstr ""
+
+#: includes/status-panel.php:30
+msgid "Only the public widget identity and button configuration are checked. No booking is made and no customer records are requested."
+msgstr ""
+
+#: includes/support-page.php:34
+msgid "Everything working as expected?"
+msgstr ""
+
+#: includes/support-page.php:34
+msgid "Check the connection or prepare a short technical report to share with NiceMenu support."
+msgstr ""
+
+#: includes/support-page.php:34
+msgid "Contact NiceMenu"
+msgstr ""
+
+#: includes/support-page.php:36
+msgid "Troubleshooting"
+msgstr ""
+
+#: includes/support-page.php:37
+msgid "Check the connection, service switch, page selection and device rules. Clear the page cache. Your theme must call wp_footer(). A widget disabled in NiceMenu may also be hidden."
+msgstr ""
+
+#: includes/support-page.php:38
+msgid "Two reservation buttons on the website?"
+msgstr ""
+
+#: includes/support-page.php:38
+msgid "The plugin prevents an extra automatic mini widget when its own mini shortcode, block or Elementor widget is present. Remove an older manually installed NiceMenu widget yourself after checking the new embed. The plugin never edits your theme or removes other scripts."
+msgstr ""
+
+#: includes/support-page.php:39
+msgid "Why does the live design differ from the preview?"
+msgstr ""
+
+#: includes/support-page.php:39
+msgid "Retrieve the latest NiceMenu design in the plugin, check your selected design source, save local changes and clear page caches. The website theme may supply additional fonts and styles."
+msgstr ""
+
+#: includes/support-page.php:42
+msgid "Technical report"
+msgstr ""
+
+#: includes/support-page.php:42
+msgid "This report excludes your site URL, location name, widget token, credentials, customer data and logs. Nothing is sent automatically."
+msgstr ""
+
+#: includes/support-page.php:44
+msgid "Support report"
+msgstr ""
+
+#: includes/support-page.php:45
+msgid "Copy report"
+msgstr ""
+
+#: includes/support-page.php:45
+msgid "Report copied."
+msgstr ""
+
+#: includes/support-page.php:45
+msgid "Copy the selected report manually."
+msgstr ""
+
+#: blocks/reservation/index.js:46
+msgid "Local editor preview. The live widget uses your saved NiceMenu settings."
+msgstr ""
+
+#: blocks/reservation/block.json
+msgctxt "block title"
+msgid "NiceMenu reservations"
+msgstr ""
+
+#: blocks/reservation/block.json
+msgctxt "block description"
+msgid "Add a NiceMenu reservation form, button or mini widget to your page."
+msgstr ""
+
+#: blocks/reservation/block.json
+msgctxt "block keyword"
+msgid "reservation"
+msgstr ""
+
+#: blocks/reservation/block.json
+msgctxt "block keyword"
+msgid "restaurant"
+msgstr ""
+
+#: blocks/reservation/block.json
+msgctxt "block keyword"
+msgid "booking"
+msgstr ""

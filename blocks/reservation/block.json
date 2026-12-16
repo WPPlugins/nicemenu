@@ -1,0 +1,22 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "nicemenu/reservation",
+  "title": "NiceMenu reservations",
+  "category": "widgets",
+  "icon": "calendar-alt",
+  "description": "Add a NiceMenu reservation form, button or mini widget to your page.",
+  "keywords": ["reservation", "restaurant", "booking"],
+  "textdomain": "nicemenu",
+  "version": "1.0.0",
+  "attributes": {
+    "view": {"type": "string", "default": "inline"},
+    "label": {"type": "string", "default": ""},
+    "profile": {"type": "string", "default": ""},
+    "language": {"type": "string", "default": "default"},
+    "loading": {"type": "string", "default": "default"}
+  },
+  "supports": {"html": false},
+  "editorScript": "nicemenu-reservation-editor",
+  "editorStyle": "file:./editor.css"
+}

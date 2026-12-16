@@ -1,0 +1,50 @@
+/* WordPress adapter for the shared NiceMenu editorial login. All rules stay on the connection page. */
+.nicemenu-settings.nicemenu-connection-page { max-width:none; }
+.nicemenu-connection-page .nm-editorial-login { min-height:0; border-radius:16px; }
+.nicemenu-connection-page .nm-editorial-login__layout { min-height:max(640px,calc(100vh - 142px)); min-height:max(640px,calc(100svh - 142px)); }
+.nicemenu-connection-page .nm-editorial-login__left { padding-inline:clamp(24px,3.5vw,64px); }
+.nicemenu-connection-page .nm-editorial-login__main { max-width:440px; padding-block:clamp(30px,4.5vh,56px); }
+.nicemenu-connection-page .nm-editorial-login h1 { padding:0; text-wrap:balance; }
+.nicemenu-connection-page .nicemenu-header { align-items:center; flex-direction:row; flex-wrap:wrap; gap:8px 20px; padding:0; margin:0; }
+.nicemenu-connection-page .nicemenu-header-actions { gap:4px 16px; }
+.nicemenu-connection-page .nicemenu-header-actions .button { min-height:44px; padding:8px 0; border:0; border-radius:0; background:transparent; color:var(--nm-login-muted); font-size:.9375rem; font-weight:600; }
+.nicemenu-connection-page .nicemenu-header-actions .button:is(:hover,:active,:focus) { background:transparent; color:var(--nm-login-ink); text-decoration:underline; text-underline-offset:4px; }
+.nicemenu-connection-page .nm-editorial-login :is(a,button,input):focus-visible { outline:3px solid #ab360f; outline-offset:3px; box-shadow:none; }
+.nicemenu-connection-page .nicemenu-connect-details { display:grid; gap:12px; padding:16px 0 0; border-top:1px solid var(--nm-login-line); }
+.nicemenu-connection-page .nicemenu-connect-consent { display:flex; align-items:flex-start; gap:12px; min-height:44px; margin:0; color:var(--nm-login-ink); font-weight:650; line-height:1.45; cursor:pointer; }
+.nicemenu-connection-page .nicemenu-connect-consent input[type="checkbox"] { appearance:auto; -webkit-appearance:checkbox; flex:0 0 24px; width:24px; height:24px; min-width:24px; margin:1px 0 0; accent-color:var(--nm-login-ink); background:initial; border:initial; box-shadow:none; cursor:pointer; }
+.nicemenu-connection-page .nicemenu-connect-consent input[type="checkbox"]::before { content:none; }
+.nicemenu-connection-page #nicemenu-service-disclosure { display:grid; gap:10px; }
+.nicemenu-connection-page #nicemenu-service-disclosure p { margin:0; color:var(--nm-login-muted); font-size:1rem; line-height:1.55; overflow-wrap:anywhere; }
+.nicemenu-connection-page #nicemenu-service-disclosure a { color:var(--nm-login-ink); font-weight:600; text-decoration:underline; text-decoration-color:#b4b5ac; text-underline-offset:3px; }
+.nicemenu-connection-page #nicemenu-service-disclosure a:hover { text-decoration-color:currentColor; }
+.nicemenu-connection-page .nm-editorial-login__submit { text-align:center; white-space:normal; }
+.nicemenu-connection-page .nm-editorial-login__submit:active:not(:disabled) { background:#ed4b18; }
+.nicemenu-connection-page .nicemenu-connect-password { text-align:center; }
+.nicemenu-connection-page .nicemenu-connected { margin:0 0 18px; overflow-wrap:anywhere; }
+.nicemenu-connection-page .nicemenu-disconnect { display:grid; justify-items:start; gap:10px; margin-top:24px; padding-top:18px; border-top:1px solid var(--nm-login-line); }
+.nicemenu-connection-page .nicemenu-disconnect p { margin:0; color:var(--nm-login-muted); font-size:1rem; }
+.nicemenu-connection-page .nicemenu-disconnect .button { border-color:var(--nm-login-line); color:var(--nm-login-ink); border-radius:11px; }
+.nicemenu-connection-page .nicemenu-disconnect .button:hover { background:#f2f1ec; border-color:#85867b; }
+.nicemenu-connection-page .nicemenu-creator { gap:4px 16px; padding:0; border:0; color:var(--nm-login-muted); font-size:.875rem; }
+.nicemenu-connection-page .nicemenu-creator a { display:inline-flex; align-items:center; gap:4px; min-height:44px; color:var(--nm-login-muted); font-weight:650; }
+.nicemenu-connection-page .nicemenu-creator a:hover { color:var(--nm-login-ink); text-decoration:underline; text-underline-offset:4px; }
+
+/* The WordPress menu takes up part of the viewport, so reflow sooner than the standalone login. */
+@media (max-width:1100px) {
+	.nicemenu-connection-page .nm-editorial-login__layout { grid-template-columns:minmax(0,1fr); min-height:0; }
+	.nicemenu-connection-page .nm-editorial-login__left { padding:24px clamp(20px,5vw,42px) 16px; }
+	.nicemenu-connection-page .nm-editorial-login__main { max-width:480px; padding:30px 0; }
+	.nicemenu-connection-page .nm-editorial-login h1 { font-size:clamp(2rem,5.8vw,2.6rem); }
+	.nicemenu-connection-page .nm-editorial-login__photo { margin:0 10px 10px; min-height:clamp(320px,60vw,470px); border-radius:16px; }
+	.nicemenu-connection-page .nm-editorial-login__photo-copy { min-height:clamp(320px,60vw,470px); padding:24px; }
+	.nicemenu-connection-page .nm-editorial-login__photo-copy > strong { font-size:clamp(1.85rem,5.5vw,2.75rem); }
+}
+@media (max-width:480px) {
+	.nicemenu-connection-page .nm-editorial-login__left { padding-inline:16px; }
+	.nicemenu-connection-page .nm-editorial-login__photo-copy { padding:20px; }
+}
+@media (forced-colors:active) {
+	.nicemenu-connection-page .nm-editorial-login__submit { border-color:ButtonText; }
+	.nicemenu-connection-page .nm-editorial-login :is(a,button,input):focus-visible { outline-color:Highlight; }
+}

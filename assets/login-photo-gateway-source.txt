@@ -1,0 +1,8 @@
+NiceMenu editorial login photo (gateway)
+Copyright (C) 2026 webjungle
+License: GPL-2.0-or-later; see ../LICENSE (plugin root LICENSE).
+
+Original, generated restaurant scene from the NiceMenu login redesign approved on 20 November 2026.
+It depicts a fictional restaurant team preparing a dining room for service; it is not a photograph of a real customer or customer restaurant.
+Source: wp-content/themes/nicemenu/assets/login-photo-gateway.webp in the NiceMenu project (docs/login-design.md).
+The plugin distributes the same 1086 x 1448 WebP asset, without modification or an external image request.
